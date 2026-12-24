@@ -1,2 +1,2 @@
-1be7aa85a2426d342d9a12a5689a3a0feb5bfc337e7060594ae53398aa52ea1b  Rainbow-Planets-Setup.exe
+ba92c0c92ffbf259ba5273da2b269f9d8691b5310624e6fd0a3630d8423b1174  Rainbow-Planets-Setup.exe
 fb3518f56a9f24beb9125640ea51e99a8b8b64174fa9736e220f4e34185c8025  Rainbow-Planets.apk
