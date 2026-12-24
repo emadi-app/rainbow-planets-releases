@@ -2,7 +2,7 @@
 
 Hier liegen die Installer von **Rainbow Planets** zum Herunterladen.
 
-**Zum Download:** [Neueste Version](https://github.com/emadi-app/rainbow-planets-releases/raw/HEAD/Rainbow-Planets-Setup.exe) (0.9.9)
+**Zum Download:** [Neueste Version](https://github.com/emadi-app/rainbow-planets-releases/raw/HEAD/Rainbow-Planets-Setup.exe) (0.9.10)
 
 Im Browser spielen: https://rainbowplanets.solisaat.de
 
