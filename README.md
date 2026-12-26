@@ -2,7 +2,7 @@
 
 Hier liegen die Installer von **Rainbow Planets** zum Herunterladen.
 
-**Zum Download:** [Neueste Version](https://github.com/emadi-app/rainbow-planets-releases/raw/HEAD/Rainbow-Planets-Setup.exe) (0.9.20)
+**Zum Download:** [Neueste Version](https://github.com/emadi-app/rainbow-planets-releases/raw/HEAD/Rainbow-Planets-Setup.exe) (0.9.21)
 
 **Für Android:** [Rainbow-Planets.apk](https://github.com/emadi-app/rainbow-planets-releases/raw/HEAD/Rainbow-Planets.apk) (1.0.0)
 
